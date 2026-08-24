@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "autoCalls": [
+      {
+        "args": [
+          {
+            "input": "by",
+            "source": "input",
+            "target": [
+              "by"
+            ]
+          }
+        ],
+        "id": "c0a24dad-ec31-4238-97ba-159484709013",
+        "methodId": "1cc81c9a-85a0-48d4-a3ce-a0e75c7279ec",
+        "when": "on-change"
+      }
+    ],
+    "featureId": "c808dc8d-a205-40fa-b707-e602f7b9bd71",
+    "id": "6e2a4143-d254-4bf7-8684-925a14d58f15",
+    "inputs": {
+      "8f3a8481-be10-41b3-911d-157e57923977": {
+        "cardinality": "one",
+        "dataType": {
+          "type": "string"
+        },
+        "id": "8f3a8481-be10-41b3-911d-157e57923977",
+        "name": "by"
+      }
+    },
+    "kind": "feature",
+    "name": "search"
+  },
+  "state": {
+    "controlMap": {
+      "024a1298-d2db-4260-aab5-a102cb411ef3": {
+        "childrens": [
+          "a0a073d7-fff7-4272-a950-b5e2f07b315c",
+          "554a023e-3feb-40b7-beb2-4969a128d101"
+        ],
+        "configs": {},
+        "id": "024a1298-d2db-4260-aab5-a102cb411ef3",
+        "parentId": "615b6fa7-065b-4ae4-ba04-35ef8a74fa23",
+        "type": "variant_branch"
+      },
+      "0ce28626-0c28-48dd-991e-2ead5f77ee81": {
+        "childrens": [
+          "7857e235-83af-42b6-af9f-fb580d6c1c76",
+          "29f31396-1df9-4b2c-88c2-953b9d9a1602"
+        ],
+        "configs": {
+          "align": "",
+          "maxHeight": "",
+          "maxWidth": "",
+          "minHeight": "",
+          "minWidth": "",
+          "name": "0ce28626-0c28-48dd-991e-2ead5f77ee81",
+          "size": "",
+          "variant": ""
+        },
+        "id": "0ce28626-0c28-48dd-991e-2ead5f77ee81",
+        "parentId": "b78ebf46-f73c-4b80-b0a7-7d5ef3bbd5c5",
+        "type": "form"
+      },
+      "16276c2e-ffa2-4084-8bdc-7af1cce837e7": {
+        "childrens": [
+          "dfbdecb7-411d-477f-8726-b231cd81d48b",
+          "6f7297af-9702-4d2b-ad9b-d40115ccc2ee"
+        ],
+        "configs": {
+          "alignItems": "center",
+          "direction": "column",
+          "fullHeight": false,
+          "gap": "2em",
+          "inline": "",
+          "justify": "center",
+          "maxHeight": "",
+          "maxWidth": "",
+          "minHeight": "400px",
+          "minWidth": "",
+          "name": "16276c2e-ffa2-4084-8bdc-7af1cce837e7",
+          "wrap": ""
+        },
+        "id": "16276c2e-ffa2-4084-8bdc-7af1cce837e7",
+        "parentId": "554a023e-3feb-40b7-beb2-4969a128d101",
+        "type": "flex"
+      },
+      "29f31396-1df9-4b2c-88c2-953b9d9a1602": {
+        "childrens": [],
+        "configs": {
+          "color": "success",
+          "disabled": "",
+          "fullWidth": true,
+          "icon": "plus",
+          "iconOnly": "",
+          "isRightIcon": "",
+          "isSubmit": true,
+          "label": "invest",
+          "murl": "",
+          "name": "29f31396-1df9-4b2c-88c2-953b9d9a1602",
+          "url": "",
+          "variant": "primary"
+        },
+        "id": "29f31396-1df9-4b2c-88c2-953b9d9a1602",
+        "parentId": "0ce28626-0c28-48dd-991e-2ead5f77ee81",
+        "type": "button"
+      },
+      "554a023e-3feb-40b7-beb2-4969a128d101": {
+        "armKind": "default",
+        "childrens": [
+          "16276c2e-ffa2-4084-8bdc-7af1cce837e7"
+        ],
+        "configs": {
+          "name": "554a023e-3feb-40b7-beb2-4969a128d101"
+        },
+        "id": "554a023e-3feb-40b7-beb2-4969a128d101",
+        "parentId": "024a1298-d2db-4260-aab5-a102cb411ef3",
+        "source": "raw",
+        "type": "branch_arm"
+      },
+      "615b6fa7-065b-4ae4-ba04-35ef8a74fa23": {
+        "childrens": [
+          "024a1298-d2db-4260-aab5-a102cb411ef3"
+        ],
+        "configs": {
+          "align": "",
+          "height": "",
+          "heightMode": "",
+          "maxWidth": "",
+          "name": "615b6fa7-065b-4ae4-ba04-35ef8a74fa23",
+          "size": "",
+          "variant": ""
+        },
+        "id": "615b6fa7-065b-4ae4-ba04-35ef8a74fa23",
+        "type": "section"
+      },
+      "6f7297af-9702-4d2b-ad9b-d40115ccc2ee": {
+        "childrens": [],
+        "configs": {
+          "align": "",
+          "color": "",
+          "label": "please-search-to-find-where-you-want-to-invest",
+          "name": "6f7297af-9702-4d2b-ad9b-d40115ccc2ee",
+          "variant": ""
+        },
+        "id": "6f7297af-9702-4d2b-ad9b-d40115ccc2ee",
+        "parentId": "16276c2e-ffa2-4084-8bdc-7af1cce837e7",
+        "type": "text"
+      },
+      "7857e235-83af-42b6-af9f-fb580d6c1c76": {
+        "bindings": {
+          "data": {
+            "path": [],
+            "root": {
+              "id": "f0e5c173-be40-4baa-8151-f09a35a10b5f",
+              "kind": "computed"
+            }
+          }
+        },
+        "cards": {
+          "key": {
+            "keyId": "68e4a45b-72d5-481f-a3b2-f298c0694e5a",
+            "kind": "key"
+          },
+          "screenId": "600e7ba0-1b58-490e-a526-c302c87db7cb"
+        },
+        "childrens": [],
+        "configs": {
+          "acl": "",
+          "component": "",
+          "debounce": "",
+          "disabled": "",
+          "icon": "",
+          "isCheckboxVisible": true,
+          "label": "please-select",
+          "max": "",
+          "min": "",
+          "multiSelect": "",
+          "multiple": "",
+          "name": "company",
+          "patterns": "",
+          "placeholder": "",
+          "prefix": "",
+          "readonly": "",
+          "required": true,
+          "rows": "",
+          "span": "1",
+          "step": "",
+          "suffix": "",
+          "type": "selectable_card",
+          "vertical": true
+        },
+        "id": "7857e235-83af-42b6-af9f-fb580d6c1c76",
+        "parentId": "0ce28626-0c28-48dd-991e-2ead5f77ee81",
+        "type": "field"
+      },
+      "a0a073d7-fff7-4272-a950-b5e2f07b315c": {
+        "childrens": [
+          "b78ebf46-f73c-4b80-b0a7-7d5ef3bbd5c5"
+        ],
+        "configs": {},
+        "id": "a0a073d7-fff7-4272-a950-b5e2f07b315c",
+        "parentId": "024a1298-d2db-4260-aab5-a102cb411ef3",
+        "type": "branch_arm",
+        "variants": [
+          {
+            "id": "b534bcb6-9803-4c43-a243-88c3904fb2e3",
+            "join": "and"
+          }
+        ]
+      },
+      "b78ebf46-f73c-4b80-b0a7-7d5ef3bbd5c5": {
+        "childrens": [
+          "0ce28626-0c28-48dd-991e-2ead5f77ee81"
+        ],
+        "configs": {
+          "fullHeight": "",
+          "fullWidth": "",
+          "lg": "",
+          "md": "",
+          "name": "b78ebf46-f73c-4b80-b0a7-7d5ef3bbd5c5",
+          "padding": true,
+          "paddingX": "",
+          "paddingY": "",
+          "sm": "",
+          "xl": "",
+          "xs": "",
+          "xxl": ""
+        },
+        "id": "b78ebf46-f73c-4b80-b0a7-7d5ef3bbd5c5",
+        "parentId": "a0a073d7-fff7-4272-a950-b5e2f07b315c",
+        "type": "col"
+      },
+      "dfbdecb7-411d-477f-8726-b231cd81d48b": {
+        "childrens": [],
+        "configs": {
+          "color": "mm",
+          "icon": "trending-up",
+          "name": "dfbdecb7-411d-477f-8726-b231cd81d48b",
+          "size": "2em"
+        },
+        "id": "dfbdecb7-411d-477f-8726-b231cd81d48b",
+        "parentId": "16276c2e-ffa2-4084-8bdc-7af1cce837e7",
+        "type": "icon"
+      }
+    },
+    "labelSamples": {},
+    "pathSamples": {},
+    "rootControlIds": [
+      "615b6fa7-065b-4ae4-ba04-35ef8a74fa23"
+    ],
+    "selectedControl": "16276c2e-ffa2-4084-8bdc-7af1cce837e7",
+    "selectedLayerId": 4
+  },
+  "v": 19
+}

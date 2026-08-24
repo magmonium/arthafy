@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "46a419c5-e485-4b9b-9f9e-5cb9f2621b42",
+    "kind": "page",
+    "name": "home"
+  },
+  "state": {
+    "controlMap": {
+      "df4d3faf-1899-4e27-a338-9b3039212287": {
+        "childrens": [
+          "e9e59e1b-e4bd-42df-91bc-c7dbb1c9106b"
+        ],
+        "configs": {
+          "align": "",
+          "height": "",
+          "heightMode": "",
+          "maxWidth": "",
+          "name": "df4d3faf-1899-4e27-a338-9b3039212287",
+          "size": "",
+          "variant": ""
+        },
+        "id": "df4d3faf-1899-4e27-a338-9b3039212287",
+        "type": "section"
+      },
+      "e9e59e1b-e4bd-42df-91bc-c7dbb1c9106b": {
+        "childrens": [],
+        "configs": {
+          "name": "e9e59e1b-e4bd-42df-91bc-c7dbb1c9106b"
+        },
+        "id": "e9e59e1b-e4bd-42df-91bc-c7dbb1c9106b",
+        "parentId": "df4d3faf-1899-4e27-a338-9b3039212287",
+        "type": "router_outlet"
+      }
+    },
+    "labelSamples": {},
+    "pathSamples": {},
+    "rootControlIds": [
+      "df4d3faf-1899-4e27-a338-9b3039212287"
+    ],
+    "selectedLayerId": 0
+  },
+  "v": 19
+}

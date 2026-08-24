@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "id": "10a53947-ed8a-4046-992c-374b45dded05",
+    "kind": "app_widget",
+    "name": "invest",
+    "variables": {
+      "eac53ab9-728a-40a5-9d1f-ac7b8781e391": {
+        "cardinality": "one",
+        "dataType": "string",
+        "id": "eac53ab9-728a-40a5-9d1f-ac7b8781e391",
+        "kind": "plain",
+        "name": "by"
+      }
+    }
+  },
+  "state": {
+    "controlMap": {
+      "16d2f095-3722-48d8-91f8-4fc6d621e51a": {
+        "childrens": [
+          "e33a9afd-99b0-4b77-94a9-297b6ed52a3d",
+          "8eed0fbc-32f6-4277-ba66-6e01ffa3d631"
+        ],
+        "configs": {
+          "align": "",
+          "height": "",
+          "heightMode": "",
+          "maxWidth": "",
+          "name": "16d2f095-3722-48d8-91f8-4fc6d621e51a",
+          "size": "",
+          "variant": ""
+        },
+        "id": "16d2f095-3722-48d8-91f8-4fc6d621e51a",
+        "type": "section"
+      },
+      "8eed0fbc-32f6-4277-ba66-6e01ffa3d631": {
+        "childrens": [],
+        "configs": {
+          "name": "8eed0fbc-32f6-4277-ba66-6e01ffa3d631"
+        },
+        "id": "8eed0fbc-32f6-4277-ba66-6e01ffa3d631",
+        "parentId": "16d2f095-3722-48d8-91f8-4fc6d621e51a",
+        "screenId": "6e2a4143-d254-4bf7-8684-925a14d58f15",
+        "screenInputs": {
+          "8f3a8481-be10-41b3-911d-157e57923977": {
+            "kind": "variable",
+            "variableId": "eac53ab9-728a-40a5-9d1f-ac7b8781e391"
+          }
+        },
+        "type": "screen"
+      },
+      "e33a9afd-99b0-4b77-94a9-297b6ed52a3d": {
+        "childrens": [],
+        "configs": {
+          "debounce": "",
+          "label": "stocks-etfs",
+          "name": "e33a9afd-99b0-4b77-94a9-297b6ed52a3d",
+          "searchLabel": "search-stocks-etf",
+          "startOpen": false,
+          "sticky": true
+        },
+        "id": "e33a9afd-99b0-4b77-94a9-297b6ed52a3d",
+        "outputScreenWrites": {
+          "searchChange": [
+            {
+              "value": {
+                "kind": "event"
+              },
+              "variableId": "eac53ab9-728a-40a5-9d1f-ac7b8781e391"
+            }
+          ]
+        },
+        "parentId": "16d2f095-3722-48d8-91f8-4fc6d621e51a",
+        "type": "section_search"
+      }
+    },
+    "labelSamples": {},
+    "pathSamples": {},
+    "rootControlIds": [
+      "16d2f095-3722-48d8-91f8-4fc6d621e51a"
+    ],
+    "selectedControl": "8eed0fbc-32f6-4277-ba66-6e01ffa3d631",
+    "selectedLayerId": 2
+  },
+  "v": 19
+}

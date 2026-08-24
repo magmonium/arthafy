@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "1e03830f-6597-424b-823a-7bf6f2f3b591",
+    "kind": "page",
+    "name": "trending"
+  },
+  "state": {
+    "controlMap": {
+      "8d616b5c-c64d-458b-b933-ae903f15de9e": {
+        "childrens": [],
+        "configs": {
+          "name": "8d616b5c-c64d-458b-b933-ae903f15de9e"
+        },
+        "id": "8d616b5c-c64d-458b-b933-ae903f15de9e",
+        "parentId": "f2ac5bff-0c14-47e3-91a1-3bd8d60a8dab",
+        "screenId": "7c530b7d-d574-434a-951b-c053766e6d93",
+        "type": "screen"
+      },
+      "f2ac5bff-0c14-47e3-91a1-3bd8d60a8dab": {
+        "childrens": [
+          "8d616b5c-c64d-458b-b933-ae903f15de9e"
+        ],
+        "configs": {
+          "align": "",
+          "height": "",
+          "heightMode": "",
+          "maxWidth": "",
+          "name": "f2ac5bff-0c14-47e3-91a1-3bd8d60a8dab",
+          "size": "",
+          "variant": ""
+        },
+        "id": "f2ac5bff-0c14-47e3-91a1-3bd8d60a8dab",
+        "type": "section"
+      }
+    },
+    "labelSamples": {},
+    "pathSamples": {},
+    "rootControlIds": [
+      "f2ac5bff-0c14-47e3-91a1-3bd8d60a8dab"
+    ],
+    "selectedControl": "8d616b5c-c64d-458b-b933-ae903f15de9e",
+    "selectedLayerId": 2
+  },
+  "v": 19
+}

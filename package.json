@@ -1,0 +1,51 @@
+{
+  "name": "Arthafy",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "assets:one": "node scripts/copy-one-assets.cjs",
+    "assets:compile": "mag-cli assets --config ./mag-cli.config.js; npm run assets:one",
+    "assets:watch": "mag-cli assets --config ./mag-cli.config.js --watch",
+    "prestart": "npm run assets:compile",
+    "start": "ng serve",
+    "prebuild": "npm run assets:compile",
+    "build": "ng build",
+    "build:dev": "ng build --configuration dev",
+    "build:wc": "mag-cli assets-wc --config ./mag-cli.config.js; npm run assets:one; mag-cli patch-wc-env",
+    "lint": "eslint .",
+    "verify:generated": "node scripts/verify-generated.cjs"
+  },
+  "dependencies": {
+    "@angular/animations": "21.2.9",
+    "@angular/common": "21.2.9",
+    "@angular/compiler": "21.2.9",
+    "@angular/core": "21.2.9",
+    "@angular/elements": "21.2.9",
+    "@angular/forms": "21.2.9",
+    "@angular/platform-browser": "21.2.9",
+    "@angular/router": "21.2.9",
+    "@magmonium/one": "^0.1.18",
+    "@ngrx/signals": "^21.0.1",
+    "rxjs": "~7.8.0",
+    "socket.io-client": "^4.8.3",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "21.2.9",
+    "@angular/cli": "21.2.9",
+    "@angular/compiler-cli": "21.2.9",
+    "@angular-builders/custom-webpack": "^21.0.0",
+    "@magmonium/cli": "^0.7.12",
+    "eslint": "^9.39.0",
+    "@eslint/js": "^9.39.0",
+    "angular-eslint": "^21.0.0",
+    "typescript-eslint": "^8.46.0",
+    "eslint-config-prettier": "^10.1.8",
+    "sass": "^1.69.5",
+    "typescript": "5.9.3",
+    "webpack": "5.105.2"
+  },
+  "overrides": {
+    "webpack": "5.105.2"
+  }
+}

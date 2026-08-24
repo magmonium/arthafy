@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.angular/
+public/assets/
+.magmonium/
+
+# Rewritten by Sync on every push (ADR 0034).
+src/app/features/
+src/app/pages/
+src/app/widgets/
+src/app/shared/lib/
+src/app/*.router.ts
+src/app/*.provide.ts
+
+# The Angular CLI's own serializer shape.
+angular.json
+tsconfig.app.json

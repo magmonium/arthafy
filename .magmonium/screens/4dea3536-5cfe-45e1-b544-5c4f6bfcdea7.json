@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "featureId": "4c652708-4a4e-4209-958b-1acb0d3f0c2d",
+    "id": "4dea3536-5cfe-45e1-b544-5c4f6bfcdea7",
+    "kind": "feature",
+    "name": "action"
+  },
+  "state": {
+    "controlMap": {
+      "dc949a13-8a3f-4d3f-80bc-7521208213db": {
+        "childrens": [],
+        "configs": {
+          "align": "",
+          "height": "",
+          "heightMode": "",
+          "maxWidth": "",
+          "name": "dc949a13-8a3f-4d3f-80bc-7521208213db",
+          "size": "",
+          "variant": ""
+        },
+        "id": "dc949a13-8a3f-4d3f-80bc-7521208213db",
+        "type": "section"
+      }
+    },
+    "labelSamples": {},
+    "pathSamples": {},
+    "rootControlIds": [
+      "dc949a13-8a3f-4d3f-80bc-7521208213db"
+    ],
+    "selectedLayerId": 0
+  },
+  "v": 19
+}

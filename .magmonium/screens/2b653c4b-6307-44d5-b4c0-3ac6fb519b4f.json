@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "2b653c4b-6307-44d5-b4c0-3ac6fb519b4f",
+    "kind": "page",
+    "name": "statistic"
+  },
+  "state": {
+    "controlMap": {
+      "1c0ae554-acbf-4da2-bef6-695234974b91": {
+        "childrens": [],
+        "configs": {
+          "align": "",
+          "color": "",
+          "label": "market",
+          "name": "1c0ae554-acbf-4da2-bef6-695234974b91",
+          "variant": ""
+        },
+        "id": "1c0ae554-acbf-4da2-bef6-695234974b91",
+        "parentId": "d5eb765c-642a-4dc1-a2a9-75d5361d778c",
+        "type": "text"
+      },
+      "c8b76bf2-3dcb-48f8-ad76-1c8db3e7936f": {
+        "childrens": [
+          "d5eb765c-642a-4dc1-a2a9-75d5361d778c"
+        ],
+        "configs": {
+          "align": "",
+          "height": "",
+          "heightMode": "",
+          "maxWidth": "",
+          "name": "c8b76bf2-3dcb-48f8-ad76-1c8db3e7936f",
+          "size": "",
+          "variant": ""
+        },
+        "id": "c8b76bf2-3dcb-48f8-ad76-1c8db3e7936f",
+        "type": "section"
+      },
+      "d5eb765c-642a-4dc1-a2a9-75d5361d778c": {
+        "childrens": [
+          "1c0ae554-acbf-4da2-bef6-695234974b91"
+        ],
+        "configs": {
+          "alignItems": "",
+          "direction": "",
+          "fullHeight": "",
+          "gap": "",
+          "inline": "",
+          "justify": "",
+          "maxHeight": "",
+          "maxWidth": "",
+          "minHeight": "",
+          "minWidth": "",
+          "name": "d5eb765c-642a-4dc1-a2a9-75d5361d778c",
+          "wrap": ""
+        },
+        "id": "d5eb765c-642a-4dc1-a2a9-75d5361d778c",
+        "parentId": "c8b76bf2-3dcb-48f8-ad76-1c8db3e7936f",
+        "type": "flex"
+      }
+    },
+    "labelSamples": {},
+    "pathSamples": {},
+    "rootControlIds": [
+      "c8b76bf2-3dcb-48f8-ad76-1c8db3e7936f"
+    ],
+    "selectedLayerId": 0
+  },
+  "v": 19
+}

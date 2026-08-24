@@ -1,0 +1,831 @@
+{
+  "appName": "Arthafy",
+  "appTarget": {
+    "appName": "Arthafy",
+    "appPath": "apps/f/mag_assets",
+    "environment": {
+      "dev": {
+        "authUrl": "https://api-dev.magmonium.com",
+        "backendUrl": "https://api-dev.magmonium.com",
+        "socketUrl": "wss://pops-dev.magmonium.com"
+      },
+      "normal": {
+        "authUrl": "http://localhost:8000",
+        "backendUrl": "http://localhost:8000",
+        "socketUrl": "wss://dev-pops.magmonium.com"
+      },
+      "prod": {
+        "authUrl": "https://api.magmonium.com",
+        "backendUrl": "https://api.magmonium.com",
+        "socketUrl": "wss://pops.magmonium.com"
+      }
+    },
+    "mode": "new"
+  },
+  "features": {
+    "4c652708-4a4e-4209-958b-1acb0d3f0c2d": {
+      "computeds": {},
+      "functions": {},
+      "hook": {
+        "calls": [
+          {
+            "args": [],
+            "id": "e86b8d70-ce0f-4a5a-8b95-4ed8125f2a58",
+            "methodId": "96be6ed9-dff1-462d-a20f-ad6f218b052c"
+          }
+        ],
+        "reads": [],
+        "writes": []
+      },
+      "id": "4c652708-4a4e-4209-958b-1acb0d3f0c2d",
+      "methods": {
+        "96be6ed9-dff1-462d-a20f-ad6f218b052c": {
+          "id": "96be6ed9-dff1-462d-a20f-ad6f218b052c",
+          "inputs": [],
+          "name": "getFinanceConfig",
+          "path": "/finance/v1/config",
+          "response": [
+            {
+              "code": "200",
+              "propertyId": "24ecb006-352a-4551-9a0f-c119f942b777",
+              "source": [
+                "summary"
+              ]
+            },
+            {
+              "code": "200",
+              "propertyId": "87890dce-689b-4c18-810c-360eee605304",
+              "source": [
+                "rebalance"
+              ]
+            },
+            {
+              "code": "200",
+              "propertyId": "abc958ff-967a-441a-a539-eb6099daec40",
+              "source": [
+                "portfolio"
+              ]
+            }
+          ],
+          "verb": "patch"
+        }
+      },
+      "name": "portfolio",
+      "properties": {
+        "24ecb006-352a-4551-9a0f-c119f942b777": {
+          "cardinality": "one",
+          "dataType": {
+            "shapeId": "f6ecacbd-36ff-42ea-b896-9d5868d8808f",
+            "type": "shape"
+          },
+          "id": "24ecb006-352a-4551-9a0f-c119f942b777",
+          "name": "summary"
+        },
+        "505b4756-2a35-472a-a53f-a328bdd271f6": {
+          "cardinality": "one",
+          "dataType": {
+            "type": "string"
+          },
+          "id": "505b4756-2a35-472a-a53f-a328bdd271f6",
+          "name": "investedAmount"
+        },
+        "87890dce-689b-4c18-810c-360eee605304": {
+          "cardinality": "many",
+          "dataType": {
+            "shapeId": "b83fc97b-98a8-40ff-8c8c-26f43938cc36",
+            "type": "shape"
+          },
+          "id": "87890dce-689b-4c18-810c-360eee605304",
+          "name": "rebalance"
+        },
+        "abc958ff-967a-441a-a539-eb6099daec40": {
+          "cardinality": "many",
+          "dataType": {
+            "shapeId": "b6091579-c607-47a1-a4c2-722d9cb4f762",
+            "type": "shape"
+          },
+          "id": "abc958ff-967a-441a-a539-eb6099daec40",
+          "name": "portfolio"
+        }
+      },
+      "shapes": {
+        "b6091579-c607-47a1-a4c2-722d9cb4f762": {
+          "id": "b6091579-c607-47a1-a4c2-722d9cb4f762",
+          "keys": [
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "db41c166-4bed-4f19-ac8d-5216b1c7e2dd",
+              "name": "symbol"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "2db7a565-72ab-4057-920a-583710df2924",
+              "name": "id"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "0d6d7590-8d51-4c4c-9092-8b19004db39d",
+              "name": "quantity"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "302b49b0-c48f-42e5-a841-04f33fde3c39",
+              "name": "price"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "75f248a4-3f56-45de-8340-741acbf350de",
+              "name": "heldAt"
+            }
+          ],
+          "name": "finance-config-bootstrap-response-portfolio"
+        },
+        "b83fc97b-98a8-40ff-8c8c-26f43938cc36": {
+          "id": "b83fc97b-98a8-40ff-8c8c-26f43938cc36",
+          "keys": [
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "f43146f5-25bc-4cda-bce1-a8ccc39ffd3f",
+              "name": "symbol"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "cd39112e-a37e-4bf9-ab93-16eb99eb2f99",
+              "name": "action"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "a725feee-14f5-4160-8b27-e9dd534c3957",
+              "name": "quantity"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "4ed75c9f-3174-4040-abd3-0db533b16cc8",
+              "name": "idealQuantity"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "e06180c6-925f-4c0a-8080-46557119748c",
+              "name": "deltaQuantity"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "f6f52bf4-bafd-4e27-918f-25f8a707d2bf",
+              "name": "minQuantity"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "8700f8b5-217a-4af7-969b-5c3e9d26fc53",
+              "name": "maxQuantity"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "8166945e-d810-4314-aae8-5769ca4c8c63",
+              "name": "currentPrice"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "a61004ed-79f6-48ad-82d7-fa4e9a3b80e6",
+              "name": "currentValue"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "8e880385-1562-4593-a5e7-6d6b18f1bc46",
+              "name": "investedValue"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "530e03f9-5b43-41e1-a12d-0b5e6316dbfa",
+              "name": "allocationPct"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "4a0ba9a7-f6b2-4649-b319-3eaab24e020e",
+              "name": "pnl"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "c7599f5f-a946-400d-b822-be3f74bdf5dc",
+              "name": "pnlPct"
+            }
+          ],
+          "name": "finance-config-bootstrap-response-rebalance"
+        },
+        "f6ecacbd-36ff-42ea-b896-9d5868d8808f": {
+          "id": "f6ecacbd-36ff-42ea-b896-9d5868d8808f",
+          "keys": [
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "e645ad0d-e2b6-4f48-835b-e1fc0fa1bcdc",
+              "name": "strategy"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "05aeafec-fe24-4a36-b77c-7db5dc31d55b",
+              "name": "minimumHold"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "214fdbb1-c5d0-492e-b9df-14a10237b490",
+              "name": "investedValue"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "e75266f7-3915-4adf-8cb5-d20fab0c9e05",
+              "name": "currentValue"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "55bcd9bd-cf2c-47dc-af12-e9e1a44a7f51",
+              "name": "pnl"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "f6a6687c-aa87-464d-be11-fa2e8bc4c755",
+              "name": "pnlPct"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "c0c863a1-c9d4-4137-a4d6-9e749802f09a",
+              "name": "cashAvailable"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "be0ba818-be48-4662-ba12-e8819c8bf4ed",
+              "name": "count"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "7cd6c9b3-af24-4902-b9c0-3e012411bdc7",
+              "name": "buy"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "36db4981-ed48-4bc6-b978-4eb119818eab",
+              "name": "sell"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "1c10814f-9292-44a6-9e7f-fa3f332845e3",
+              "name": "rebalance"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "9ccc7957-7770-4960-b8bf-f9e27c99efe8",
+              "name": "owned"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "dfcdc514-c2b6-4ab0-bd0c-40eaa71f3e7e",
+              "name": "deferred"
+            }
+          ],
+          "name": "finance-config-bootstrap-response-summary"
+        }
+      },
+      "variants": {
+        "817c27ea-c3d1-4de3-8986-191d16b00ed2": {
+          "id": "817c27ea-c3d1-4de3-8986-191d16b00ed2",
+          "name": "positive_return",
+          "rule": {
+            "children": [
+              {
+                "id": "rn2",
+                "kind": "check",
+                "operand": {
+                  "kind": "literal",
+                  "value": 0
+                },
+                "operator": ">",
+                "path": [
+                  "24ecb006-352a-4551-9a0f-c119f942b777",
+                  "f6a6687c-aa87-464d-be11-fa2e8bc4c755"
+                ]
+              }
+            ],
+            "connective": "all",
+            "id": "rn1",
+            "kind": "group",
+            "negated": false
+          }
+        }
+      }
+    },
+    "c808dc8d-a205-40fa-b707-e602f7b9bd71": {
+      "computeds": {
+        "f0e5c173-be40-4baa-8151-f09a35a10b5f": {
+          "args": {
+            "2cb8316c-a8bc-41c7-9436-518ef8c0a7b8": {
+              "path": [
+                "a3077860-25a8-4c0a-a52d-925a23600632"
+              ],
+              "source": "path"
+            },
+            "e665fc90-0c49-4246-a369-d5015ab2de56": {
+              "path": [
+                "ac0665fc-8548-4ac0-83dc-a56e897cdc63"
+              ],
+              "source": "path"
+            }
+          },
+          "functionId": "b564efc8-6449-49f3-bcd5-2da1100c417c",
+          "id": "f0e5c173-be40-4baa-8151-f09a35a10b5f",
+          "name": "rawResults"
+        }
+      },
+      "functions": {
+        "6e6cf509-f7ba-42f5-8f63-0fd8516edcb0": {
+          "aiDrafted": true,
+          "body": "const mapped = results.reduce((acc, item) => {\n    const key = item.symbol;\n    acc[key] = item;\n    return acc;\n  }, {} as Record<string, FinanceSearchUpdateResponseResults>);\n\n  return { ...searchResults, ...mapped };",
+          "description": "Merges an array of finance search results into an existing record keyed by each result's symbol.",
+          "id": "6e6cf509-f7ba-42f5-8f63-0fd8516edcb0",
+          "name": "mapSearchResults",
+          "params": [
+            {
+              "cardinality": "many",
+              "dataType": {
+                "shapeId": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+                "type": "shape"
+              },
+              "id": "2bfbd3c0-dd5e-4be1-9033-a953f5e95e57",
+              "name": "results"
+            },
+            {
+              "cardinality": "map",
+              "dataType": {
+                "shapeId": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+                "type": "shape"
+              },
+              "id": "dcf593d3-aecf-4834-b639-dde92e86129c",
+              "name": "searchResults"
+            }
+          ],
+          "returnCardinality": "map",
+          "returnType": {
+            "shapeId": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+            "type": "shape"
+          }
+        },
+        "b564efc8-6449-49f3-bcd5-2da1100c417c": {
+          "aiDrafted": true,
+          "body": "if (!value) return undefined;\n\n  const search = value.toLowerCase();\n  const matches = Object.values(resultSource).filter(\n    (item) =>\n      item.name.toLowerCase().includes(search) ||\n      item.symbol.toLowerCase().includes(search)\n  );\n\n  return matches.length ? matches : undefined;",
+          "description": "Returns an array of finance search results whose name or symbol includes the given value (case‑insensitive), or undefined if none match.",
+          "id": "b564efc8-6449-49f3-bcd5-2da1100c417c",
+          "name": "getSearchResult",
+          "params": [
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "2cb8316c-a8bc-41c7-9436-518ef8c0a7b8",
+              "name": "value"
+            },
+            {
+              "cardinality": "map",
+              "dataType": {
+                "shapeId": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+                "type": "shape"
+              },
+              "id": "e665fc90-0c49-4246-a369-d5015ab2de56",
+              "name": "resultSource"
+            }
+          ],
+          "returnCardinality": "many",
+          "returnType": {
+            "shapeId": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+            "type": "shape"
+          },
+          "returnUndefined": true
+        }
+      },
+      "id": "c808dc8d-a205-40fa-b707-e602f7b9bd71",
+      "methods": {
+        "1cc81c9a-85a0-48d4-a3ce-a0e75c7279ec": {
+          "conditions": [
+            {
+              "id": "cc1",
+              "operator": ">",
+              "target": [
+                "payload",
+                "by"
+              ],
+              "transform": {
+                "args": [
+                  {
+                    "kind": "pipe"
+                  }
+                ],
+                "kind": "call",
+                "pipeParam": 0,
+                "target": {
+                  "kind": "native",
+                  "ref": {
+                    "group": "string",
+                    "name": "length"
+                  }
+                }
+              },
+              "value": "2"
+            }
+          ],
+          "id": "1cc81c9a-85a0-48d4-a3ce-a0e75c7279ec",
+          "inputs": [
+            {
+              "source": "fixed",
+              "target": [
+                "payload",
+                "on"
+              ],
+              "value": "company"
+            },
+            {
+              "arg": "by",
+              "source": "args",
+              "target": [
+                "payload",
+                "by"
+              ]
+            }
+          ],
+          "name": "getFinanceSearch",
+          "path": "/finance/v1/search",
+          "persists": [
+            {
+              "arg": "by",
+              "id": "e9a95dfa-d6f8-409a-a246-79dd02dc41dc",
+              "key": "",
+              "propertyId": "a3077860-25a8-4c0a-a52d-925a23600632",
+              "shelf": "store",
+              "source": [],
+              "sourceKind": "args",
+              "timing": "before"
+            }
+          ],
+          "response": [
+            {
+              "code": "200",
+              "propertyId": "ac0665fc-8548-4ac0-83dc-a56e897cdc63",
+              "source": [],
+              "transform": {
+                "args": [
+                  {
+                    "path": [
+                      "results"
+                    ],
+                    "source": "response"
+                  },
+                  {
+                    "path": [
+                      "ac0665fc-8548-4ac0-83dc-a56e897cdc63"
+                    ],
+                    "source": "state"
+                  }
+                ],
+                "functionId": "6e6cf509-f7ba-42f5-8f63-0fd8516edcb0"
+              }
+            }
+          ],
+          "verb": "put"
+        }
+      },
+      "name": "company",
+      "properties": {
+        "a3077860-25a8-4c0a-a52d-925a23600632": {
+          "cardinality": "one",
+          "dataType": {
+            "type": "string"
+          },
+          "id": "a3077860-25a8-4c0a-a52d-925a23600632",
+          "name": "companySerchedBy"
+        },
+        "ac0665fc-8548-4ac0-83dc-a56e897cdc63": {
+          "cardinality": "map",
+          "dataType": {
+            "shapeId": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+            "type": "shape"
+          },
+          "id": "ac0665fc-8548-4ac0-83dc-a56e897cdc63",
+          "name": "searchResults"
+        }
+      },
+      "shapes": {
+        "7630905b-9991-41b6-9a36-86a319ff9b5f": {
+          "id": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+          "keys": [
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "2870af3c-8aed-47e7-8e67-9d5ed8d91456",
+              "name": "name"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "68e4a45b-72d5-481f-a3b2-f298c0694e5a",
+              "name": "symbol"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "23cdb1f7-3a7f-4c21-9491-719d43112f04",
+              "name": "price"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "ef61044a-a73e-4ee7-a1e8-575a30a5c72e",
+              "name": "type"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "string"
+              },
+              "id": "fe645024-f327-4f5d-96ae-a72e3780beee",
+              "name": "k"
+            },
+            {
+              "cardinality": "one",
+              "dataType": {
+                "type": "number"
+              },
+              "id": "c477301c-246f-412e-a9f4-34e464de50b0",
+              "name": "cagr"
+            }
+          ],
+          "name": "finance-search-update-response-results"
+        },
+        "b2381899-1f1b-4560-abfc-5b3e87d18dd1": {
+          "id": "b2381899-1f1b-4560-abfc-5b3e87d18dd1",
+          "keys": [],
+          "name": "search-result-map"
+        },
+        "bac7bc72-ccd2-49b4-aeb6-718742e60406": {
+          "id": "bac7bc72-ccd2-49b4-aeb6-718742e60406",
+          "keys": [
+            {
+              "cardinality": "one",
+              "dataType": {
+                "shapeId": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+                "type": "shape"
+              },
+              "id": "3e9195d4-7594-4ee9-b732-f1e049327c22",
+              "name": "key"
+            }
+          ],
+          "name": "finance-search-map"
+        }
+      },
+      "variants": {
+        "b534bcb6-9803-4c43-a243-88c3904fb2e3": {
+          "id": "b534bcb6-9803-4c43-a243-88c3904fb2e3",
+          "name": "with_search_result",
+          "rule": {
+            "children": [
+              {
+                "count": true,
+                "id": "rn4",
+                "kind": "check",
+                "operand": {
+                  "kind": "literal",
+                  "value": 0
+                },
+                "operator": ">",
+                "path": [
+                  "ac0665fc-8548-4ac0-83dc-a56e897cdc63"
+                ]
+              }
+            ],
+            "connective": "all",
+            "id": "rn3",
+            "kind": "group",
+            "negated": false
+          }
+        }
+      }
+    }
+  },
+  "functions": {},
+  "npmAllowlist": {},
+  "screens": [
+    {
+      "featureId": "4c652708-4a4e-4209-958b-1acb0d3f0c2d",
+      "id": "4dea3536-5cfe-45e1-b544-5c4f6bfcdea7",
+      "kind": "feature",
+      "name": "action"
+    },
+    {
+      "id": "46a419c5-e485-4b9b-9f9e-5cb9f2621b42",
+      "kind": "page",
+      "name": "home"
+    },
+    {
+      "featureId": "4c652708-4a4e-4209-958b-1acb0d3f0c2d",
+      "id": "7c530b7d-d574-434a-951b-c053766e6d93",
+      "kind": "feature",
+      "name": "portfolio"
+    },
+    {
+      "id": "2b653c4b-6307-44d5-b4c0-3ac6fb519b4f",
+      "kind": "page",
+      "name": "statistic"
+    },
+    {
+      "id": "1e03830f-6597-424b-823a-7bf6f2f3b591",
+      "kind": "page",
+      "name": "trending"
+    },
+    {
+      "id": "10a53947-ed8a-4046-992c-374b45dded05",
+      "kind": "app_widget",
+      "name": "invest",
+      "variables": {
+        "eac53ab9-728a-40a5-9d1f-ac7b8781e391": {
+          "cardinality": "one",
+          "dataType": "string",
+          "id": "eac53ab9-728a-40a5-9d1f-ac7b8781e391",
+          "kind": "plain",
+          "name": "by"
+        }
+      }
+    },
+    {
+      "autoCalls": [
+        {
+          "args": [
+            {
+              "input": "by",
+              "source": "input",
+              "target": [
+                "by"
+              ]
+            }
+          ],
+          "id": "c0a24dad-ec31-4238-97ba-159484709013",
+          "methodId": "1cc81c9a-85a0-48d4-a3ce-a0e75c7279ec",
+          "when": "on-change"
+        }
+      ],
+      "featureId": "c808dc8d-a205-40fa-b707-e602f7b9bd71",
+      "id": "6e2a4143-d254-4bf7-8684-925a14d58f15",
+      "inputs": {
+        "8f3a8481-be10-41b3-911d-157e57923977": {
+          "cardinality": "one",
+          "dataType": {
+            "type": "string"
+          },
+          "id": "8f3a8481-be10-41b3-911d-157e57923977",
+          "name": "by"
+        }
+      },
+      "kind": "feature",
+      "name": "search"
+    },
+    {
+      "featureId": "c808dc8d-a205-40fa-b707-e602f7b9bd71",
+      "id": "600e7ba0-1b58-490e-a526-c302c87db7cb",
+      "inputs": {
+        "3591d7b2-08ec-48e4-b964-6cdb94c5535e": {
+          "cardinality": "one",
+          "dataType": {
+            "shapeId": "7630905b-9991-41b6-9a36-86a319ff9b5f",
+            "type": "shape"
+          },
+          "id": "3591d7b2-08ec-48e4-b964-6cdb94c5535e",
+          "name": "data",
+          "origin": "card",
+          "required": true
+        }
+      },
+      "kind": "feature",
+      "name": "company-summary"
+    },
+    {
+      "id": "f3bd699e-f7ac-44dd-a396-9d61e7e86a56",
+      "inputs": {
+        "b86e0db4-0cfd-4ecd-9e45-5216c665323d": {
+          "cardinality": "one",
+          "dataType": {
+            "type": "string"
+          },
+          "id": "b86e0db4-0cfd-4ecd-9e45-5216c665323d",
+          "name": "id",
+          "required": true
+        }
+      },
+      "kind": "app_widget",
+      "name": "company-details"
+    }
+  ],
+  "v": 19,
+  "wcConfig": {
+    "company": "magmonium",
+    "description": "Derived from the Sanskrit word for wealth and prosperity—one of the four goals of human life (Purushartha)—Artha blends deep cultural relevance with a sharp, modern fintech feel.\n\nArtha is a smart, automated portfolio management and analytics platform tailored specifically for Indian retail and HNI investors. It bridges the gap between basic broker apps and complex financial advisory software by consolidating multi-broker Demat accounts, Mutual Funds, Sovereign Gold Bonds, and F&O positions into a unified live dashboard.",
+    "logoSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\" role=\"img\" aria-labelledby=\"title desc\">\n  <title id=\"title\">Finance rupee growth logo</title>\n  <desc id=\"desc\">Blue wallet with rupee coin, rising bars and green growth arrow.</desc>\n  <defs>\n    <linearGradient id=\"wallet\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#24B8FF\"/>\n      <stop offset=\"0.48\" stop-color=\"#0877F5\"/>\n      <stop offset=\"1\" stop-color=\"#1238CF\"/>\n    </linearGradient>\n    <linearGradient id=\"walletDark\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#1031B6\"/>\n      <stop offset=\"1\" stop-color=\"#071D7E\"/>\n    </linearGradient>\n    <linearGradient id=\"strap\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#138EFF\"/>\n      <stop offset=\"1\" stop-color=\"#1736D4\"/>\n    </linearGradient>\n    <linearGradient id=\"bar1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#22B6FF\"/>\n      <stop offset=\"1\" stop-color=\"#1752ED\"/>\n    </linearGradient>\n    <linearGradient id=\"bar2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#16E19B\"/>\n      <stop offset=\"1\" stop-color=\"#058D92\"/>\n    </linearGradient>\n    <linearGradient id=\"bar3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#85F31B\"/>\n      <stop offset=\"0.48\" stop-color=\"#13C96C\"/>\n      <stop offset=\"1\" stop-color=\"#0A6D86\"/>\n    </linearGradient>\n    <linearGradient id=\"arrow\" x1=\"0\" y1=\"1\" x2=\"1\" y2=\"0\">\n      <stop offset=\"0\" stop-color=\"#12B8D8\"/>\n      <stop offset=\"0.45\" stop-color=\"#07C98A\"/>\n      <stop offset=\"1\" stop-color=\"#73F21E\"/>\n    </linearGradient>\n    <radialGradient id=\"coin\" cx=\"35%\" cy=\"28%\" r=\"75%\">\n      <stop offset=\"0\" stop-color=\"#FFF06A\"/>\n      <stop offset=\"0.52\" stop-color=\"#FFC21A\"/>\n      <stop offset=\"1\" stop-color=\"#FF8A00\"/>\n    </radialGradient>\n    <linearGradient id=\"coinRim\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFF477\"/>\n      <stop offset=\"1\" stop-color=\"#FFC72A\"/>\n    </linearGradient>\n    <filter id=\"shadow\" x=\"-25%\" y=\"-25%\" width=\"150%\" height=\"150%\">\n      <feDropShadow dx=\"0\" dy=\"20\" stdDeviation=\"22\" flood-color=\"#001550\" flood-opacity=\"0.28\"/>\n    </filter>\n    <filter id=\"soft\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\">\n      <feGaussianBlur stdDeviation=\"8\"/>\n    </filter>\n  </defs>\n\n  <g filter=\"url(#shadow)\">\n    <!-- Back of wallet -->\n    <path d=\"M197 512c0-58 47-105 105-105h405c70 0 126 56 126 126v221c0 79-64 143-143 143H345c-82 0-148-66-148-148V512z\" fill=\"url(#walletDark)\"/>\n\n    <!-- Rising bars -->\n    <rect x=\"345\" y=\"365\" width=\"120\" height=\"292\" rx=\"30\" fill=\"url(#bar1)\"/>\n    <rect x=\"490\" y=\"300\" width=\"130\" height=\"357\" rx=\"31\" fill=\"url(#bar2)\"/>\n    <rect x=\"648\" y=\"208\" width=\"143\" height=\"449\" rx=\"34\" fill=\"url(#bar3)\"/>\n\n    <!-- Subtle bar highlights -->\n    <path d=\"M362 388c37-21 62-27 86-28v77c-32 12-56 26-86 51z\" fill=\"#fff\" opacity=\"0.12\"/>\n    <path d=\"M508 323c36-18 63-24 95-22v82c-35 12-64 31-95 56z\" fill=\"#fff\" opacity=\"0.12\"/>\n    <path d=\"M666 232c42-17 75-19 108-12v88c-43 17-75 43-108 74z\" fill=\"#fff\" opacity=\"0.14\"/>\n\n    <!-- Growth arrow -->\n    <path d=\"M260 394c97-101 215-122 323-170 92-41 171-95 243-173l-51-19c-15-6-15-27 1-32l139-47c16-5 31 9 28 25l-23 145c-3 18-26 23-37 9l-32-44c-78 94-170 159-277 206-107 47-221 70-314 149-18 15-31-17 0-49z\" fill=\"url(#arrow)\"/>\n    <path d=\"M275 382c118-84 239-108 344-155 80-36 149-83 210-145\" fill=\"none\" stroke=\"#B9FF75\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.28\"/>\n\n    <!-- Front wallet -->\n    <path d=\"M188 563c0-30 19-57 48-67l101-35c20-7 42-2 58 11 54 44 133 81 222 97 62 12 127 14 187 6 24-3 47 7 60 27 9 14 13 30 13 46v118c0 92-75 167-167 167H356c-93 0-168-75-168-168V563z\" fill=\"url(#wallet)\"/>\n    <path d=\"M188 563c0-30 19-57 48-67l101-35c20-7 42-2 58 11 55 45 138 82 229 98 75 13 151 13 220-2\" fill=\"none\" stroke=\"#29C8FF\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n\n    <!-- Wallet highlight -->\n    <path d=\"M226 591c63 87 167 133 285 131 94-2 184-34 256-91-18 121-126 218-256 218H355c-72 0-129-58-129-129V591z\" fill=\"#fff\" opacity=\"0.07\"/>\n\n    <!-- Coin in front for clear rupee visibility -->\n    <circle cx=\"506\" cy=\"612\" r=\"145\" fill=\"url(#coinRim)\"/>\n    <circle cx=\"506\" cy=\"612\" r=\"121\" fill=\"url(#coin)\" stroke=\"#F39A00\" stroke-width=\"8\"/>\n    <ellipse cx=\"470\" cy=\"570\" rx=\"58\" ry=\"28\" fill=\"#fff\" opacity=\"0.18\" filter=\"url(#soft)\"/>\n    <!-- Vector rupee symbol: no font dependency -->\n    <g fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n      <path d=\"M452 548 H566\"/>\n      <path d=\"M452 582 H550\"/>\n      <path d=\"M467 548 C528 548 548 559 548 582 C548 609 522 624 473 624 H456\"/>\n      <path d=\"M474 624 L548 695\"/>\n    </g>\n\n    <!-- Strap -->\n    <path d=\"M644 639c20-34 55-56 94-59l123-11c31-3 58 22 58 53v108c0 31-25 56-56 56H735c-56 0-99-49-91-104 2-15 2-28 0-43z\" fill=\"url(#strap)\" stroke=\"#29B8FF\" stroke-width=\"12\"/>\n    <circle cx=\"806\" cy=\"681\" r=\"38\" fill=\"#F6F8FF\" stroke=\"#1740C3\" stroke-width=\"8\"/>\n    <circle cx=\"796\" cy=\"669\" r=\"12\" fill=\"#fff\" opacity=\"0.8\"/>\n  </g>\n</svg>\n",
+    "pwaBgColor": "#D65C62",
+    "pwaColor": "#DEDAF1",
+    "theme": "light"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+out-tsc/
+.angular/
+.nx/
+*.tsbuildinfo
+# Compiled from mag_assets by `npm run assets:compile` — never hand-edited,
+# and never committed.
+public/assets/
+
+# Local only
+.env
+.env.*
+.DS_Store

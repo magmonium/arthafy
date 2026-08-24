@@ -1,0 +1,16 @@
+<m-section>
+  <m-flex>
+    <m-text-output />
+    <m-stat [label]="data()?.name ?? ''" noTranslate>
+      <span value>
+        <m-flex direction="row" gap="1em" [fullHeight]="false">
+          <m-flex direction="column">
+            <m-text-output align="left" color="mm" [label]="data()?.symbol ?? ''" noTranslate />
+            <m-text-output variant="footer" [label]="data()?.price | money" noTranslate />
+          </m-flex>
+          <m-button icon="open" [iconOnly]="false" color="mm" [fullWidth]="false" variant="ghost" [isSubmit]="false" [mSidePanel]="sidePanelConfig" />
+        </m-flex>
+      </span>
+    </m-stat>
+  </m-flex>
+</m-section>

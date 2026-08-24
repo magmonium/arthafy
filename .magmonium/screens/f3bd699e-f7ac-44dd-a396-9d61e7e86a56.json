@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "id": "f3bd699e-f7ac-44dd-a396-9d61e7e86a56",
+    "inputs": {
+      "b86e0db4-0cfd-4ecd-9e45-5216c665323d": {
+        "cardinality": "one",
+        "dataType": {
+          "type": "string"
+        },
+        "id": "b86e0db4-0cfd-4ecd-9e45-5216c665323d",
+        "name": "id",
+        "required": true
+      }
+    },
+    "kind": "app_widget",
+    "name": "company-details"
+  },
+  "state": {
+    "controlMap": {
+      "05b5c46d-549c-41a2-8690-f800078bf93b": {
+        "childrens": [
+          "3d43d850-6206-4d17-a29d-39b4596693c5"
+        ],
+        "configs": {
+          "align": "",
+          "height": "",
+          "heightMode": "",
+          "maxWidth": "",
+          "name": "05b5c46d-549c-41a2-8690-f800078bf93b",
+          "size": "",
+          "variant": ""
+        },
+        "id": "05b5c46d-549c-41a2-8690-f800078bf93b",
+        "type": "section"
+      },
+      "3d43d850-6206-4d17-a29d-39b4596693c5": {
+        "childrens": [
+          "ced8225a-858c-42f5-93ec-fa62ef5bed06"
+        ],
+        "configs": {
+          "actionButton": "",
+          "align": "",
+          "icon": "",
+          "label": "",
+          "maxWidth": "",
+          "menuName": "",
+          "name": "3d43d850-6206-4d17-a29d-39b4596693c5",
+          "reverse": "",
+          "spacing": "",
+          "sticky": "",
+          "subLabel": ""
+        },
+        "id": "3d43d850-6206-4d17-a29d-39b4596693c5",
+        "parentId": "05b5c46d-549c-41a2-8690-f800078bf93b",
+        "type": "section_header"
+      },
+      "926b0f41-7456-4044-882b-ffb6ed94b778": {
+        "bindings": {
+          "label": {
+            "path": [],
+            "root": {
+              "id": "b86e0db4-0cfd-4ecd-9e45-5216c665323d",
+              "kind": "input"
+            }
+          }
+        },
+        "childrens": [],
+        "configs": {
+          "align": "",
+          "color": "",
+          "name": "926b0f41-7456-4044-882b-ffb6ed94b778",
+          "variant": ""
+        },
+        "id": "926b0f41-7456-4044-882b-ffb6ed94b778",
+        "parentId": "ced8225a-858c-42f5-93ec-fa62ef5bed06",
+        "textSource": "dynamic",
+        "type": "text"
+      },
+      "ced8225a-858c-42f5-93ec-fa62ef5bed06": {
+        "childrens": [
+          "926b0f41-7456-4044-882b-ffb6ed94b778"
+        ],
+        "configs": {},
+        "id": "ced8225a-858c-42f5-93ec-fa62ef5bed06",
+        "parentId": "3d43d850-6206-4d17-a29d-39b4596693c5",
+        "type": "section_header_label"
+      }
+    },
+    "labelSamples": {},
+    "pathSamples": {},
+    "rootControlIds": [
+      "05b5c46d-549c-41a2-8690-f800078bf93b"
+    ],
+    "selectedLayerId": 0
+  },
+  "v": 19
+}

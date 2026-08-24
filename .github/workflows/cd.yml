@@ -1,0 +1,76 @@
+name: CD
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  version-check:
+    name: Check Version Change
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.check.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check if version changed
+        id: check
+        run: |
+          FILE="mag_assets/remote/arthafy.yml"
+          BASE_SHA="$(git rev-parse HEAD~1)"
+          CHANGED=$(git diff ${BASE_SHA} HEAD --name-only | grep -c "^${FILE}$" || true)
+          if [ "$CHANGED" -gt "0" ]; then
+            PREV=$(git show ${BASE_SHA}:${FILE} 2>/dev/null | grep '^version:' | awk '{print $2}' || echo "")
+            CURR=$(grep '^version:' ${FILE} | awk '{print $2}')
+            if [ "$PREV" != "$CURR" ]; then
+              echo "changed=true" >> $GITHUB_OUTPUT
+              echo "Version changed: $PREV → $CURR"
+            else
+              echo "changed=false" >> $GITHUB_OUTPUT
+              echo "Version unchanged: $CURR (nothing to deploy)"
+            fi
+          else
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "Manifest not modified (nothing to deploy)"
+          fi
+
+  deploy:
+    name: Build & Deploy to Magmonium
+    needs: version-check
+    if: needs.version-check.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build assets and web component
+        run: npm run build:wc
+        env:
+          BUILD_CONFIG: prod
+      - name: Package as bundle.zip
+        run: cd dist/arthafy-wc && zip -r ../../bundle.zip .
+      - name: Upload bundle to backend
+        run: |
+          ENDPOINT="${{ secrets.MAG_ENDPOINT }}"
+          ENDPOINT="${ENDPOINT%/}"
+          APP_ID="${{ secrets.MAG_APP_ID }}"
+          APP_ID="${APP_ID//[$'\t\r\n ']/}"
+          curl -f -X POST \
+            -H "Authorization: Bearer ${{ secrets.MAG_DEPLOY_TOKEN }}" \
+            -F "bundle=@bundle.zip" \
+            "${ENDPOINT}/store/v1/bundle/${APP_ID}"
+      - name: Trigger deployment
+        run: |
+          ENDPOINT="${{ secrets.MAG_ENDPOINT }}"
+          ENDPOINT="${ENDPOINT%/}"
+          APP_ID="${{ secrets.MAG_APP_ID }}"
+          APP_ID="${APP_ID//[$'\t\r\n ']/}"
+          curl -f -X POST \
+            -H "Authorization: Bearer ${{ secrets.MAG_DEPLOY_TOKEN }}" \
+            "${ENDPOINT}/store/v1/deploy/${APP_ID}"

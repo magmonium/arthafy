@@ -1,0 +1,15 @@
+<m-section>
+  @if (companyStore.variant().with_search_result) {
+    <m-col [padding]="true">
+      <m-section-form>
+        <m-section-form-item name="company" [span]="1" type="selectable_card" label="please-select" [required]="true" [isCheckboxVisible]="true" [vertical]="true" [data]="companyCards()" [element]="companyCard" />
+        <m-button icon="plus" variant="primary" color="success" [fullWidth]="true" label="invest" [isSubmit]="true" />
+      </m-section-form>
+    </m-col>
+  } @else {
+    <m-flex direction="column" justify="center" alignItems="center" gap="2em" [fullHeight]="false" minHeight="400px">
+      <m-icon color="mm" size="2em" name="trending-up" [one]="true" />
+      <m-text-output label="please-search-to-find-where-you-want-to-invest" />
+    </m-flex>
+  }
+</m-section>

@@ -1,0 +1,40 @@
+<m-section>
+  <m-section-hero [centered]="true" [padding]="true" variant="electric" maxWidth="900px" minHeight="200px">
+    <m-flex justify="center" alignItems="center" [fullHeight]="true">
+      <m-section size="lg" heightMode="fixed" variant="noBorder" align="center">
+        <m-col md="4">
+          <m-flex justify="center" alignItems="center" minHeight="200px">
+            <m-icon color="inverseText" size="4em" name="brifcase" />
+          </m-flex>
+        </m-col>
+        <m-col md="8">
+          <m-flex direction="column" justify="center" alignItems="start" gap="0.5em" minHeight="200px">
+            <m-text-output color="inverseText" label="s-portfolio" [params]="portfolioTranslateParams()" />
+            <m-stat label="total-investment" cornerPosition="top-right" icon="arrow-up" cornerIcon="arrow-down" variant="no-x-padding" align="left" color="inverseText" surface="plain">
+              <span value>
+                <m-flex>
+                  <m-text-output [label]="portfolioStore.summary()?.currentValue | money" noTranslate />
+                </m-flex>
+              </span>
+              <span corner>
+                <m-flex direction="row" justify="center" alignItems="center" gap="5px">
+                  @if (portfolioStore.variant().positive_return) {
+                    <m-icon color="success" size="16px" name="arrow-up" [one]="true" />
+                    <m-text-output color="success" [label]="portfolioStore.summary()?.pnlPct | percentage" noTranslate />
+                  } @else if (!portfolioStore.variant().positive_return) {
+                    <m-icon color="error" size="16px" name="arrow-down" [one]="true" />
+                    <m-text-output color="error" [label]="portfolioStore.summary()?.pnlPct | percentage" noTranslate />
+                  }
+                </m-flex>
+              </span>
+            </m-stat>
+            <m-section-button-group align="center" size="lg" variant="spaced">
+              <m-button label="invest" icon="plus" color="inverseText" variant="secondary" [mSidePanel]="investSidePanelConfig" />
+              <m-button label="configuration" icon="adjust" variant="primary" color="success" />
+            </m-section-button-group>
+          </m-flex>
+        </m-col>
+      </m-section>
+    </m-flex>
+  </m-section-hero>
+</m-section>

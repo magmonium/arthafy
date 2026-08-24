@@ -1,0 +1,7 @@
+app: arthafy
+componentPath: src/app
+componentName: wc
+className: ArthafyWebComponent
+appConfigPath: src/app/wc.config
+selector: arthafy-wc
+appId: REPLACE_WITH_DEV_APP_ID

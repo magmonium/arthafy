@@ -1,0 +1,4 @@
+<m-section>
+  <m-section-search [sticky]="true" label="stocks-etfs" searchLabel="search-stocks-etf" [startOpen]="false" (searchChange)="by.set($event)" />
+  <arthafy-company-search [by]="by()" />
+</m-section>

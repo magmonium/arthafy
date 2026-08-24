@@ -1,0 +1,20 @@
+app: arthafy
+version: 0.0.1
+name: Arthafy
+description: Derived from the Sanskrit word for wealth and prosperity—one of the four goals of human life (Purushartha)—Artha blends deep cultural relevance with a sharp, modern fintech feel.
+
+Artha is a smart, automated portfolio management and analytics platform tailored specifically for Indian retail and HNI investors. It bridges the gap between basic broker apps and complex financial advisory software by consolidating multi-broker Demat accounts, Mutual Funds, Sovereign Gold Bonds, and F&O positions into a unified live dashboard.
+company: magmonium
+componentPath: src/app
+componentName: wc
+className: ArthafyWebComponent
+appConfigPath: src/app/wc.config
+selector: arthafy-wc
+logo: assets/logo/icon.svg
+theme: light
+pwa:
+  desc: Derived from the Sanskrit word for wealth and prosperity—one of the four goals of human life (Purushartha)—Artha blends deep cultural relevance with a sharp, modern fintech feel.
+
+Artha is a smart, automated portfolio management and analytics platform tailored specifically for Indian retail and HNI investors. It bridges the gap between basic broker apps and complex financial advisory software by consolidating multi-broker Demat accounts, Mutual Funds, Sovereign Gold Bonds, and F&O positions into a unified live dashboard.
+  color: '#DEDAF1'
+  bgcolor: '#D65C62'
